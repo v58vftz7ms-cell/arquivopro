@@ -59,9 +59,15 @@ struct ContentView: View {
     }
 
     private var sidebar: some View {
-        List(selection: $location) {
+        List {
             ForEach(FileLocation.allCases, id: \.self) { item in
-                Label(item.rawValue, systemImage: item.icon).tag(item)
+                Button {
+                    location = item
+                } label: {
+                    Label(item.rawValue, systemImage: item.icon)
+                        .foregroundStyle(location == item ? .tint : .primary)
+                }
+                .buttonStyle(.plain)
             }
         }
         .navigationTitle("Arquivo Pro")
