@@ -1,0 +1,27 @@
+name: ArquivoPro
+options:
+  deploymentTarget:
+    iOS: "18.1"
+  bundleIdPrefix: com.everyhouur
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    TARGETED_DEVICE_FAMILY: "1,2"
+targets:
+  ArquivoPro:
+    type: application
+    platform: iOS
+    sources:
+      - path: ArquivoPro
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.everyhouur.arquivopro
+        INFOPLIST_FILE: ArquivoPro/Info.plist
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "iPhone Developer"
+        DEVELOPMENT_TEAM: ""
+        SUPPORTS_MACCATALYST: false
+        SWIFT_STRICT_CONCURRENCY: minimal
+    scheme:
+      testTargets: []
