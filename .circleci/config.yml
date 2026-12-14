@@ -1,0 +1,40 @@
+version: 2.1
+
+jobs:
+  build-ios:
+    macos:
+      xcode: 16.4.0
+    resource_class: m4pro.medium
+    steps:
+      - checkout
+      - run:
+          name: Mostrar ambiente Xcode
+          command: xcodebuild -version
+      - run:
+          name: Compilar archive iOS sem assinatura
+          command: |
+            xcodebuild \
+              -project ArquivoPro.xcodeproj \
+              -scheme ArquivoPro \
+              -configuration Release \
+              -sdk iphoneos \
+              -destination 'generic/platform=iOS' \
+              -archivePath "$PWD/ArquivoPro.xcarchive" \
+              CODE_SIGNING_ALLOWED=NO \
+              CODE_SIGNING_REQUIRED=NO \
+              archive
+      - run:
+          name: Empacotar IPA sem assinatura
+          command: |
+            rm -rf Payload artifacts
+            mkdir -p Payload artifacts
+            cp -R ArquivoPro.xcarchive/Products/Applications/ArquivoPro.app Payload/
+            ditto -c -k --sequesterRsrc --keepParent Payload artifacts/ArquivoPro-unsigned.ipa
+      - store_artifacts:
+          path: artifacts/ArquivoPro-unsigned.ipa
+          destination: ArquivoPro-unsigned.ipa
+
+workflows:
+  build-ios:
+    jobs:
+      - build-ios
