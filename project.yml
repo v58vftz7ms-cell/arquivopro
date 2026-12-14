@@ -18,6 +18,7 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.everyhouur.arquivopro
         INFOPLIST_FILE: ArquivoPro/Info.plist
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         SUPPORTS_MACCATALYST: false
         SWIFT_STRICT_CONCURRENCY: minimal
     scheme:
