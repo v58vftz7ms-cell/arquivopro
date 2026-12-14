@@ -37,7 +37,7 @@ jobs:
             cp -R ArquivoPro.xcarchive/Products/Applications/ArquivoPro.app Payload/
             # IPA padrão, sem metadados AppleDouble/Resource Fork.
             # O GBox injeta o provisioning profile e a assinatura depois.
-            (cd Payload && zip -qry -X ../artifacts/ArquivoPro-unsigned.ipa .)
+            zip -qry -X artifacts/ArquivoPro-unsigned.ipa Payload
       - store_artifacts:
           path: artifacts/ArquivoPro-unsigned.ipa
           destination: ArquivoPro-unsigned.ipa
