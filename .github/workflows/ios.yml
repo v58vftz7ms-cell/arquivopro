@@ -9,6 +9,7 @@ jobs:
     env:
       SCHEME: ArquivoPro
       BUNDLE_ID: com.everyhouur.arquivopro
+      SIGNING_ENABLED: ${{ secrets.IOS_CERTIFICATE_BASE64 != '' && secrets.IOS_PROVISIONING_PROFILE_BASE64 != '' }}
     steps:
       - uses: actions/checkout@v4
       - name: Select Xcode
@@ -20,7 +21,7 @@ jobs:
       - name: Build archive without signing
         run: xcodebuild -project ArquivoPro.xcodeproj -scheme "$SCHEME" -configuration Release -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/ArquivoPro.xcarchive" CODE_SIGNING_ALLOWED=NO archive | xcpretty
       - name: Install signing assets
-        if: ${{ secrets.IOS_CERTIFICATE_BASE64 != '' && secrets.IOS_PROVISIONING_PROFILE_BASE64 != '' }}
+        if: env.SIGNING_ENABLED == 'true'
         env:
           CERT_B64: ${{ secrets.IOS_CERTIFICATE_BASE64 }}
           CERT_PASSWORD: ${{ secrets.IOS_CERTIFICATE_PASSWORD }}
@@ -36,7 +37,7 @@ jobs:
           mkdir -p "$HOME/Library/MobileDevice/Provisioning Profiles"
           cp "$RUNNER_TEMP/profile.mobileprovision" "$HOME/Library/MobileDevice/Provisioning Profiles/ArquivoPro.mobileprovision"
       - name: Export IPA
-        if: ${{ secrets.IOS_CERTIFICATE_BASE64 != '' && secrets.IOS_PROVISIONING_PROFILE_BASE64 != '' }}
+        if: env.SIGNING_ENABLED == 'true'
         env:
           TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
           EXPORT_METHOD: ${{ secrets.IOS_EXPORT_METHOD }}
