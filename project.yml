@@ -18,9 +18,6 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.everyhouur.arquivopro
         INFOPLIST_FILE: ArquivoPro/Info.plist
-        CODE_SIGN_STYLE: Manual
-        CODE_SIGN_IDENTITY: "iPhone Developer"
-        DEVELOPMENT_TEAM: ""
         SUPPORTS_MACCATALYST: false
         SWIFT_STRICT_CONCURRENCY: minimal
     scheme:

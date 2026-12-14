@@ -35,7 +35,9 @@ jobs:
             rm -rf Payload artifacts
             mkdir -p Payload artifacts
             cp -R ArquivoPro.xcarchive/Products/Applications/ArquivoPro.app Payload/
-            ditto -c -k --sequesterRsrc --keepParent Payload artifacts/ArquivoPro-unsigned.ipa
+            # IPA padrão, sem metadados AppleDouble/Resource Fork.
+            # O GBox injeta o provisioning profile e a assinatura depois.
+            (cd Payload && zip -qry -X ../artifacts/ArquivoPro-unsigned.ipa .)
       - store_artifacts:
           path: artifacts/ArquivoPro-unsigned.ipa
           destination: ArquivoPro-unsigned.ipa
