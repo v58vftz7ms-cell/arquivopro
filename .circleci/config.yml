@@ -11,6 +11,12 @@ jobs:
           name: Mostrar ambiente Xcode
           command: xcodebuild -version
       - run:
+          name: Instalar XcodeGen
+          command: brew install xcodegen
+      - run:
+          name: Gerar projeto Xcode válido
+          command: xcodegen generate --spec project.yml
+      - run:
           name: Compilar archive iOS sem assinatura
           command: |
             xcodebuild \
