@@ -59,8 +59,10 @@ struct ContentView: View {
     }
 
     private var sidebar: some View {
-        List(FileLocation.allCases, selection: $location) { item in
-            Label(item.rawValue, systemImage: item.icon).tag(item)
+        List(selection: $location) {
+            ForEach(FileLocation.allCases, id: \.self) { item in
+                Label(item.rawValue, systemImage: item.icon).tag(item)
+            }
         }
         .navigationTitle("Arquivo Pro")
     }
