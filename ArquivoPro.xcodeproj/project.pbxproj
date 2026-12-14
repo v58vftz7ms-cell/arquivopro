@@ -1,0 +1,32 @@
+// !$*UTF8*$!
+{
+ archiveVersion = 1;
+ objectVersion = 56;
+ objects = {
+  111111111111111111111111 /* Project object */ = { isa = PBXProject; attributes = { LastUpgradeCheck = 1620; ORGANIZATIONNAME = "Every Houur"; TargetAttributes = { 222222222222222222222222 = { CreatedOnToolsVersion = 16.2; }; }; }; buildConfigurationList = 333333333333333333333333 /* Project configs */; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = ( en, Base, ); mainGroup = 444444444444444444444444; productRefGroup = 555555555555555555555555; projectDirPath = ""; projectRoot = ""; targets = ( 222222222222222222222222, ); };
+  222222222222222222222222 /* ArquivoPro target */ = { isa = PBXNativeTarget; buildConfigurationList = 666666666666666666666666 /* Target configs */; buildPhases = ( 777777777777777777777777, 888888888888888888888888, 999999999999999999999999, ); buildRules = (); dependencies = (); name = ArquivoPro; productName = ArquivoPro; productReference = AAAAAAAAAAAAAAAAAAAAAAAA; productType = "com.apple.product-type.application"; };
+  333333333333333333333333 /* Project configs */ = { isa = XCConfigurationList; buildConfigurations = ( BBBBBBBBBBBBBBBBBBBBBBBB, CCCCCCCCCCCCCCCCCCCCCCCC, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  666666666666666666666666 /* Target configs */ = { isa = XCConfigurationList; buildConfigurations = ( DDDDDDDDDDDDDDDDDDDDDDDD, EEEEEEEEEEEEEEEEEEEEEEEE, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+  444444444444444444444444 = { isa = PBXGroup; children = ( 212121212121212121212121, 202020202020202020202020, ); sourceTree = "<group>"; };
+  212121212121212121212121 = { isa = PBXGroup; children = ( 121212121212121212121212, 131313131313131313131313, 141414141414141414141414, 151515151515151515151515, 161616161616161616161616, 171717171717171717171717, 181818181818181818181818, FFFFFFFFFFFFFFFFFFFFFFFF, ); path = ArquivoPro; sourceTree = "<group>"; };
+  555555555555555555555555 = { isa = PBXGroup; children = ( AAAAAAAAAAAAAAAAAAAAAAAA, ); name = Products; sourceTree = "<group>"; };
+  777777777777777777777777 = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = ( 303030303030303030303030, 313131313131313131313131, 323232323232323232323232, 333333333333333333333333, 343434343434343434343434, 353535353535353535353535, ); runOnlyForDeploymentPostprocessing = 0; };
+  888888888888888888888888 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = ( 363636363636363636363636, ); runOnlyForDeploymentPostprocessing = 0; };
+  999999999999999999999999 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+  FFFFFFFFFFFFFFFFFFFFFFFF = { isa = PBXGroup; children = ( 191919191919191919191919, ); name = Resources; path = ArquivoPro/Resources; sourceTree = "<group>"; };
+  121212121212121212121212 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArquivoProApp.swift; sourceTree = "<group>"; };
+  131313131313131313131313 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+  141414141414141414141414 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileItem.swift; sourceTree = "<group>"; };
+  151515151515151515151515 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileStore.swift; sourceTree = "<group>"; };
+  161616161616161616161616 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DocumentPicker.swift; sourceTree = "<group>"; };
+  171717171717171717171717 = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewController.swift; sourceTree = "<group>"; };
+  181818181818181818181818 = { isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+  191919191919191919191919 = { isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = LaunchBackground.colorset; sourceTree = "<group>"; };
+  202020202020202020202020 = { isa = PBXFileReference; lastKnownFileType = text; path = README.md; sourceTree = "<group>"; };
+  AAAAAAAAAAAAAAAAAAAAAAAA = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArquivoPro.app; sourceTree = BUILT_PRODUCTS_DIR; };
+  303030303030303030303030 = { isa = PBXBuildFile; fileRef = 121212121212121212121212; }; 313131313131313131313131 = { isa = PBXBuildFile; fileRef = 131313131313131313131313; }; 323232323232323232323232 = { isa = PBXBuildFile; fileRef = 141414141414141414141414; }; 333333333333333333333333 = { isa = PBXBuildFile; fileRef = 151515151515151515151515; }; 343434343434343434343434 = { isa = PBXBuildFile; fileRef = 161616161616161616161616; }; 353535353535353535353535 = { isa = PBXBuildFile; fileRef = 171717171717171717171717; }; 363636363636363636363636 = { isa = PBXBuildFile; fileRef = 191919191919191919191919; };
+  BBBBBBBBBBBBBBBBBBBBBBBB = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Debug; }; CCCCCCCCCCCCCCCCCCCCCCCC = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+  DDDDDDDDDDDDDDDDDDDDDDDD = { isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGNING_ALLOWED = NO; INFOPLIST_FILE = ArquivoPro/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 18.1; PRODUCT_BUNDLE_IDENTIFIER = com.everyhouur.arquivopro; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; }; name = Debug; }; EEEEEEEEEEEEEEEEEEEEEEEE = { isa = XCBuildConfiguration; buildSettings = { ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGNING_ALLOWED = NO; INFOPLIST_FILE = ArquivoPro/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 18.1; PRODUCT_BUNDLE_IDENTIFIER = com.everyhouur.arquivopro; PRODUCT_NAME = "$(TARGET_NAME)"; SDKROOT = iphoneos; TARGETED_DEVICE_FAMILY = "1,2"; SWIFT_VERSION = 5.0; }; name = Release; };
+ };
+ rootObject = 111111111111111111111111;
+}
