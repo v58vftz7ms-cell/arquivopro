@@ -65,7 +65,7 @@ struct ContentView: View {
                     location = item
                 } label: {
                     Label(item.rawValue, systemImage: item.icon)
-                        .foregroundStyle(location == item ? .tint : .primary)
+                        .foregroundStyle(location == item ? Color.accentColor : Color.primary)
                 }
                 .buttonStyle(.plain)
             }
